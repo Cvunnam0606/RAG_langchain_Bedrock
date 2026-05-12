@@ -1,0 +1,2 @@
+# RAG_langchain_Bedrock
+RAG_langchain_Bedrock
